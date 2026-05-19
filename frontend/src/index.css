@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0a1628;
+  --color-secondary: #00c9a7;
+  --color-background: #f8f9ff;
+  --color-surface: #ffffff;
+  --color-on-surface: #0b1c30;
+  --color-surface-container: #e5eeff;
+  
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-sans;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
